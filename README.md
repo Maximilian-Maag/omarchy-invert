@@ -163,6 +163,16 @@ sudo chmod +x /usr/local/bin/omarchy-toggle-invert
 - Single-monitor and multi-monitor setups
 - Rotated output fallback confirmed
 
+## Uninstall
+
+```bash
+bash install.sh --uninstall
+```
+
+Removes the module symlink and the CLI only when they point into (or match) this
+checkout, and takes the `require` line and the keybinding block back out of the
+Hyprland config by exact content.
+
 ## License
 
 MIT
